@@ -3,6 +3,16 @@ https://exercism.org/de
 ### My Learning Notes 
 ## What I Learned From the Exercises
 
+## Exercises
+
+- **01 – Hello World:** [Code](./01_hello_world.py)
+- **02 – Lasagna:** [Code](./02_lasagna.py)
+- **03 – Arcade Game:** [Code](./03_arcade_game.py)
+- **04 – Exchange:** [Code](./04_exchange.py)
+- **05 – Conditionals:** [Code](./05_conditionals.py)
+- **06 – Black Jack:** [Code](./06_black_jack.py)
+
+
 ### **Learning Exercises**
 
 ### (1) hello-world
